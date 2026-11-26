@@ -1,0 +1,385 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    background: transparent;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo h2 {
+    font-size: 20px;
+    color: rgb(255, 167, 4);
+}
+
+
+nav {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 50px;
+    color: rgb(255, 187, 0);
+    font-size: 15px;
+
+    
+    
+}
+
+ a{
+    text-decoration: none;
+    color: aliceblue;
+    position: relative;
+    align-items: center;
+    font-size: 25px;
+    color: rgb(221, 151, 0);
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    text-decoration: none;
+}
+
+ul a {
+    display: inline-block;
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: orange;
+    padding-right: 20px;
+    border-right: 1px solid white;
+}
+
+
+ul a:hover {
+    transform: scale(1.1);
+}
+
+
+#home {
+    width: 100%;
+}
+
+#home img {
+    display: block;
+    width: 100%;
+    height: auto;
+    
+}
+    
+
+
+
+
+.home-text {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    
+}
+
+.home-text h1 {
+    color: rgb(227, 168, 5);
+    font-size: 80px;
+    font-family: 'dancing script', cursive;
+    margin-bottom: 10px;
+}
+
+.home-text h2 {
+    color: aliceblue;
+    font-family:'Courier New', Courier, monospace;
+    padding-bottom: 15px;
+
+}
+
+.home-text h2 i {
+    color: rgb(239, 212, 11);
+    
+}
+
+.home-text p {
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-text button {
+    background-color: rgb(224, 165, 0);
+    border-radius:10px ;
+    border: none;
+    padding: 7px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.home-text button:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+#about {
+    background-color: #D8C3A5;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+    
+
+
+.about-image img {
+    border-radius: 15%;
+    margin-top: 15px;
+}
+
+.about-text h1 {
+     margin-bottom: 10px;
+     font-family: 'dancing script', cursive;
+     border-radius: 10%;
+     border: 1px solid#000000;
+     display: inline-block;
+     width: fit-content;
+     border: 1px solid #6F4E37;
+     border-radius: 20px;
+     padding: 5px 15px;
+     color: #000000;
+   
+}
+
+.about-text h2 {
+    margin-bottom: 10px;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+
+} 
+
+.about-text p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#menu {
+  background-color: #41240d;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 40px 20px; 
+}
+
+.btn-arrow {
+    background: #e8b77b;
+    color: #3b281b;
+    text-decoration: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+
+.btn-arrow:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: 0.3s;
+    
+}
+
+.menu-header h2 {
+  text-align: center;   
+  color: #D8C3A5;          
+  margin-bottom: 10px;
+}
+
+.menu-header p {
+  text-align: center;   
+  color: #ffffff;          
+  margin-bottom: 30px;
+  text-decoration: underline;
+}
+
+
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    
+}
+.menu-card1 {
+    border: 1px solid #705039;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #66432a;
+    color: #D8C3A5;
+    position: relative;
+    
+
+    width: 320px;
+    height: 140px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.menu-card1 img {
+    border-radius: 10px;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.menu-card1 h3 {
+    color: #ffffff;
+    padding-bottom: 8px;
+}
+
+
+    
+
+
+.menu-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.menu-card2 {
+    border: 1px solid #705039;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #66432a;
+    color: #D8C3A5;
+    position: relative;
+
+    width: 320px;
+    height: 140px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.menu-card2 img {
+    border-radius: 10px;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.menu-card2 h3 {
+    color: #ffffff;
+    padding-bottom: 8px;
+}
+
+
+
+
+.menu-card3 {
+    border: 1px solid #705039;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #66432a;
+    color: #D8C3A5;
+    position: relative;
+
+    width: 320px;
+    height: 140px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.menu-card3 img {
+    border-radius: 10px;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.menu-card3 h3 {
+    color: #ffffff;
+    padding-bottom: 8px;
+}
+
+.footer-container {
+    background-color: #332115;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.footer-logo {
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    padding-right: 100px;
+}
+
+
+.footer-logo h2 {
+    color: #D8C3A5;
+    
+}
+
+.footer-logo p {
+  color: #D8C3A5;  
+}
+
+.footer-contact {
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    padding-right: 100px;
+}
+
+.footer-contact h3 {
+color: #D8C3A5;
+}
+
+.footer-contact p {
+    color: #D8C3A5;
+}
+
+.footer-social {
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    padding-right: 100px;
+}
+
+.footer-social h3 {
+color: #D8C3A5;
+}
+
+.footer-social p {
+color: #D8C3A5; 
+}
+
+.footer-copy {
+    padding: bottom 20px;  ;
+    font-size: small;
+    
+}
+
+.footer-copy p {
+ color:#D8C3A5
+}
